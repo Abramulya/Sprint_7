@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+Test set: CourierTest
+-------------------------------------------------------------------------------
+Tests run: 18, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 133.18 s <<< FAILURE! - in CourierTest
+CourierTest.testLoginWithoutPassword[Логин: test_courier_1769774612481, Пароль: password123, Имя: Иван]  Time elapsed: 60.26 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <400> but was <504>.
+
+	at CourierTest.testLoginWithoutPassword(CourierTest.java:145)
+
+CourierTest.testLoginWithoutPassword[Логин: courier_1769774612489, Пароль: qwerty, Имя: Анна]  Time elapsed: 60.133 s  <<< FAILURE!
+java.lang.AssertionError: 
+1 expectation failed.
+Expected status code <400> but was <504>.
+
+	at CourierTest.testLoginWithoutPassword(CourierTest.java:145)
+
